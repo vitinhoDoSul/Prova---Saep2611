@@ -1,0 +1,59 @@
+@model ProvaSaep27.Models.Produto
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h2>Novo Produto</h2>
+
+<form asp-action="Create" method="post">
+
+    <div class="form-group">
+        <label asp-for="MaterialNome"></label>
+        <input asp-for="MaterialNome" class="form-control" />
+        <span asp-validation-for="MaterialNome" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Preco"></label>
+        <input asp-for="Preco" class="form-control" />
+        <span asp-validation-for="Preco" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Estoque"></label>
+        <input asp-for="Estoque" class="form-control" />
+        <span asp-validation-for="Estoque" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Textura"></label>
+        <input asp-for="Textura" class="form-control" />
+        <span asp-validation-for="Textura" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Cor"></label>
+        <input asp-for="Cor" class="form-control" />
+        <span asp-validation-for="Cor" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Peso"></label>
+        <input asp-for="Peso" class="form-control" />
+        <span asp-validation-for="Peso" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Validade"></label>
+        <input asp-for="Validade" type="date" class="form-control" />
+        <span asp-validation-for="Validade" class="text-danger"></span>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary">Salvar</button>
+    <a asp-action="Index" class="btn btn-secondary">Voltar</a>
+
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
